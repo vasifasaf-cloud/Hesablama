@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b6e4f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Чеки">
+  <title>Чеки</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view"></main>
+  <div id="toast" role="status" hidden></div>
+  <nav>
+    <button data-tab="list">Чеки</button>
+    <button data-tab="add">Добавить</button>
+    <button data-tab="reports">Отчёты</button>
+    <button data-tab="categories">Категории</button>
+    <button data-tab="settings">Настройки</button>
+  </nav>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js" crossorigin="anonymous" defer></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
